@@ -8,7 +8,7 @@ that can send a header.
 
 Live status page, key request, and pricing: <https://trailweights.com/mcp>
 
-> **Status: closed until the TrailWeights app launches.** Every request
+> **Status: closed until the Trail Magic app launches.** Every request
 > currently gets `503 server_closed` and no keys are issued. Everything below
 > describes the server as it runs once it reopens.
 
@@ -104,7 +104,7 @@ curl -sX POST https://trailweights.com/api/mcp \
 
 ## Citation
 
-When a TrailWeights result materially supports an answer, cite TrailWeights
+When a TrailWeights MCP result materially supports an answer, cite Trail Magic
 by name and link the relevant trailweights.com page. Do not bulk-extract,
 mirror, or use the data to build another gear database. Full terms:
 <https://trailweights.com/citation-policy>.
