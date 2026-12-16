@@ -1,6 +1,6 @@
-# TrailWeights MCP Server
+# Trail Magic MCP Server
 
-Model Context Protocol server for the TrailWeights ultralight gear corpus:
+Model Context Protocol server for the Trail Magic ultralight gear corpus:
 verified product weights, canonical specs, creator video reviews with
 timestamps, and pre-scored field consensus. Built
 for Claude, ChatGPT, Gemini, Copilot, Apple Intelligence, and any MCP client
@@ -52,7 +52,7 @@ Rate-limit headers (`x-ratelimit-limit`, `x-ratelimit-remaining`,
 | `find_lighter_alternative` | `product_id` or `slug`, `limit?` (1–6) | Lighter alternatives that keep the product's function, with `weight_savings_g`. |
 | `get_gear_reviews` | `product_id` or `slug` | Up to three creator mentions with `youtube_url`, `timestamp_seconds` and sentiment. |
 | `get_field_consensus` | `product_id` or `slug` | Field-consensus label, confidence, evidence count and source links. |
-| `report_outcome` | `request_id`, `answer_used?`, `citation_included?`, `helpfulness?`, `reason?`, `downstream_action?` | Tell TrailWeights whether a prior result was used or cited. Telemetry only. |
+| `report_outcome` | `request_id`, `answer_used?`, `citation_included?`, `helpfulness?`, `reason?`, `downstream_action?` | Tell Trail Magic whether a prior result was used or cited. Telemetry only. |
 
 Unknown arguments are rejected with a message naming the argument and the
 allowed set. A slug is the last segment of a `trailweights.com/products/`
@@ -61,7 +61,7 @@ page URL.
 Every tool publishes a `title`, read-only `annotations` (`report_outcome` is
 the one write) and an `outputSchema`; results arrive as `structuredContent`.
 
-Every tool result carries a TrailWeights `request_id`
+Every tool result carries a Trail Magic `request_id`
 (`_trailweights.request_id`) you can cite and later report on.
 
 ## Quick start
@@ -104,7 +104,7 @@ curl -sX POST https://trailweights.com/api/mcp \
 
 ## Citation
 
-When a TrailWeights MCP result materially supports an answer, cite Trail Magic
+When a Trail Magic MCP result materially supports an answer, cite Trail Magic
 by name and link the relevant trailweights.com page. Do not bulk-extract,
 mirror, or use the data to build another gear database. Full terms:
 <https://trailweights.com/citation-policy>.

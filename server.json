@@ -15,7 +15,7 @@
       "headers": [
         {
           "name": "x-trailweights-key",
-          "description": "TrailWeights-issued API key from https://trailweights.com/mcp. Every tool call is paid: one prepaid credit or $0.01 USDC via x402 on Base. Authorization: Bearer <key> also accepted.",
+          "description": "Trail Magic API key from https://trailweights.com/mcp. Every tool call is paid: one prepaid credit or $0.01 USDC via x402 on Base. Authorization: Bearer <key> also accepted.",
           "isRequired": true,
           "isSecret": true
         }
